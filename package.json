@@ -57,9 +57,15 @@
     "./swatch-archive": "./swatch-archive/swatch-archive.js",
     "./fit-review": "./fit-review/fit-review.js",
     "./fabric-care-label": "./fabric-care-label/fabric-care-label.js",
-    "./material-cost": "./material-cost/material-cost.js"
+    "./material-cost": "./material-cost/material-cost.js",
+    "./pattern-export": "./pattern-export/pattern-export.js",
+    "./studio-order-review": "./studio-order-review/studio-order-review.js",
+    "./final-outfit-board": "./final-outfit-board/final-outfit-board.js"
   },
   "files": [
+    "final-outfit-board",
+    "studio-order-review",
+    "pattern-export",
     "material-cost",
     "fabric-care-label",
     "fit-review",
@@ -119,15 +125,29 @@
     "docs",
     "README.md",
     "NOTICE.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md",
+    "llms.txt",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
-    "test": "node tests/browser.mjs"
+    "test": "node tests/browser.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
   },
   "devDependencies": {
     "playwright": "1.58.2"
   },
   "license": "MIT",
-  "author": "Brajesh Kumar"
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/bias-atelier-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/bias-atelier-ui/issues"
+  }
 }
