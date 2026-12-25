@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-shrinkage-estimate",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate pre-wash cut dimensions from measured shrinkage percentages.",
+  "main": "shrinkage-estimate.js",
+  "exports": {
+    ".": "./shrinkage-estimate.js",
+    "./style.css": "./shrinkage-estimate.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "shrinkage-estimate.js",
+    "shrinkage-estimate.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "shrinkage-estimate"
+  }
+}
