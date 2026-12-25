@@ -3,7 +3,11 @@
 
 An original couture atelier component library with tactile textile artwork, real native form state and reversible choreography.
 
-[Live catalogue](https://brajesh31-dev.github.io/bias-atelier-ui/) · [Documentation](docs/README.md) · [Roadmap](docs/ROADMAP.md)
+[Live catalogue](https://brajesh31-dev.github.io/bias-atelier-ui/) · [Documentation](docs/README.md) · [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md)
+
+**Contents:** [Components](#component-catalogue) · [Run and verify](#run-and-verify) · [Design architecture](#design-architecture)
+
+## Component catalogue
 
 | Component | Actual behavior | Package name |
 |---|---|---|
@@ -60,14 +64,17 @@ An original couture atelier component library with tactile textile artwork, real
 | [Fit Review](fit-review/) | Validate measurements, review an immutable local snapshot and confirm it. | `@brajesh31-dev/bias-fit-review` |
 | [Fabric Care Label](fabric-care-label/) | Create a local washing, drying and ironing instruction label. | `@brajesh31-dev/bias-fabric-care-label` |
 | [Material Cost](material-cost/) | Calculate exact line item prices and total for fabric, thread and buttons. | `@brajesh31-dev/bias-material-cost` |
+| [Pattern Export](pattern-export/) | Preview and download exact measurement JSON or CSV bytes locally. | `@brajesh31-dev/bias-pattern-export` |
+| [Studio Order Review](studio-order-review/) | Review and confirm the exact local garment-order snapshot. | `@brajesh31-dev/bias-studio-order-review` |
+| [Final Outfit Board](final-outfit-board/) | Compose a constrained outfit, review and confirm the individual garment IDs. | `@brajesh31-dev/bias-final-outfit-board` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first fifty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. The collection contains 56 distinct controls. Install source locally using `npm install ./seam-allowance`; GitHub Packages and verified release tarballs are the distribution channels; public npmjs publication is not used. See [installation](docs/INSTALL.md).
 
 ## Run and verify
 ```sh
 npm run check
 npm install --ignore-scripts
-npx playwright install chromium
+npx playwright install --with-deps --only-shell chromium
 npm test
 python -m http.server 8000
 ```
