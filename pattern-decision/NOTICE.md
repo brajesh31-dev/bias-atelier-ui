@@ -1,0 +1,2 @@
+# Original artwork and sound
+All initial Bias Atelier artwork was produced from a new couture-specific design direction using OpenAI ImageGen, then separated into individual, locally bundled WebP pieces for native interactive behavior. No existing kit's artwork or code is copied. No recorded music or licensed soundtrack is bundled. Source code and repository-authored assets are licensed under MIT to the extent applicable.
