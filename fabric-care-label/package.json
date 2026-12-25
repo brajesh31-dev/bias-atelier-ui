@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-fabric-care-label",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Create a local washing, drying and ironing instruction label.",
+  "main": "fabric-care-label.js",
+  "exports": {
+    ".": "./fabric-care-label.js",
+    "./style.css": "./fabric-care-label.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "fabric-care-label.js",
+    "fabric-care-label.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "fabric-care-label"
+  }
+}
