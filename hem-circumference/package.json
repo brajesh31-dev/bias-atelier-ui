@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-hem-circumference",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate the full hem circumference from the flat measured width.",
+  "main": "hem-circumference.js",
+  "exports": {
+    ".": "./hem-circumference.js",
+    "./style.css": "./hem-circumference.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "hem-circumference.js",
+    "hem-circumference.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "hem-circumference"
+  }
+}
