@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pin-cushion",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Toggle nine individual marking pins in a velvet cushion.",
+  "main": "pin-cushion.js",
+  "exports": {
+    ".": "./pin-cushion.js",
+    "./style.css": "./pin-cushion.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pin-cushion.js",
+    "pin-cushion.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pin-cushion"
+  }
+}
