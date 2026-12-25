@@ -1,0 +1,10 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+const finishes={french:['French seam','Enclosed raw edges · lightweight woven fabrics'],felled:['Flat-felled seam','Two parallel stitch lines · durable woven construction'],overlock:['Overlocked seam','Wrapped raw edge · stretch or woven seam finishing']};
+export class BiasSeamFinish extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./seam-finish.css',import.meta.url)}"><fieldset><legend>Seam construction</legend>${Object.entries(finishes).map(([id,[name]],i)=>`<label><input type="radio" name="finish" value="${id}" aria-label="${name}" ${i?'':'checked'}><img src="${art(id)}" alt="${name} detail"><span>${name}</span></label>`).join('')}</fieldset><div class="spec"><img alt=""><div><strong></strong><p></p></div></div><output aria-live="polite"></output>`;this.shadowRoot.addEventListener('change',()=>{this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))})}
+ connectedCallback(){this.#paint()}attributeChangedCallback(){this.#paint()}get value(){return this.shadowRoot.querySelector('input:checked')?.value||'french'}set value(v){if(!Object.hasOwn(finishes,v))v='french';this.shadowRoot.querySelector('[value='+v+']').checked=true;this.#paint()}
+ formResetCallback(){this.value='french'}formDisabledCallback(){this.#paint()}formStateRestoreCallback(v){this.value=v}
+ #paint(){let s=this.shadowRoot,v=this.value,d=this.hasAttribute('disabled')||this.matches(':disabled'),[name,description]=finishes[v];s.querySelectorAll('input').forEach(i=>{i.disabled=d;i.closest('label').classList.toggle('selected',i.checked)});let img=s.querySelector('.spec img');img.src=art(v);img.alt=name+' close-up';s.querySelector('strong').textContent=name;s.querySelector('.spec p').textContent=description;s.querySelector('output').textContent=name+' selected';this.#f.setFormValue(v)}
+}
+if(!customElements.get('bias-seam-finish'))customElements.define('bias-seam-finish',BiasSeamFinish)
