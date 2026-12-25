@@ -52,9 +52,19 @@
     "./fitting-changes": "./fitting-changes/fitting-changes.js",
     "./press-timer": "./press-timer/press-timer.js",
     "./quality-inspection": "./quality-inspection/quality-inspection.js",
-    "./alteration-queue": "./alteration-queue/alteration-queue.js"
+    "./alteration-queue": "./alteration-queue/alteration-queue.js",
+    "./pattern-draft": "./pattern-draft/pattern-draft.js",
+    "./swatch-archive": "./swatch-archive/swatch-archive.js",
+    "./fit-review": "./fit-review/fit-review.js",
+    "./fabric-care-label": "./fabric-care-label/fabric-care-label.js",
+    "./material-cost": "./material-cost/material-cost.js"
   },
   "files": [
+    "material-cost",
+    "fabric-care-label",
+    "fit-review",
+    "swatch-archive",
+    "pattern-draft",
     "alteration-queue",
     "quality-inspection",
     "press-timer",
