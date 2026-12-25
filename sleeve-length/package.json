@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-sleeve-length",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust the precise sleeve length with a reversible cuff.",
+  "main": "sleeve-length.js",
+  "exports": {
+    ".": "./sleeve-length.js",
+    "./style.css": "./sleeve-length.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "sleeve-length.js",
+    "sleeve-length.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "sleeve-length"
+  }
+}
