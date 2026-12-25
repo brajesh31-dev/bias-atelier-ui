@@ -1,3 +1,8 @@
+import './notch-pair/notch-pair.js';
+import './textile-patchwork/textile-patchwork.js';
+import './fit-profile/fit-profile.js';
+import './ease-calculator/ease-calculator.js';
+import './length-converter/length-converter.js';
 import './bias-angle/bias-angle.js';
 import './grainline-compass/grainline-compass.js';
 import './button-spacing/button-spacing.js';
