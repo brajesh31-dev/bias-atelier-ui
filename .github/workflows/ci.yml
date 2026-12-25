@@ -1,0 +1,20 @@
+name: Component checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts
+      - run: npm run check
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm test
+      - run: |
+          for component in seam-allowance fabric-selector pattern-fold; do npm pack "./$component" --dry-run; done
