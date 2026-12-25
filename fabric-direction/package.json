@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-fabric-direction",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose warp or weft orientation, and reverse the arrow independently.",
+  "main": "fabric-direction.js",
+  "exports": {
+    ".": "./fabric-direction.js",
+    "./style.css": "./fabric-direction.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "fabric-direction.js",
+    "fabric-direction.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "fabric-direction"
+  }
+}
