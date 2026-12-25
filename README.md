@@ -10,8 +10,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Seam Allowance](seam-allowance/) | Size and exact allowance with physical stitch marker | `@brajesh31-dev/bias-seam-allowance` |
 | [Fabric Selector](fabric-selector/) | Native exclusive cloth selection | `@brajesh31-dev/bias-fabric-selector` |
 | [Pattern Fold](pattern-fold/) | Reversible paper fold plus independent guides | `@brajesh31-dev/bias-pattern-fold` |
+| [Bias Angle](bias-angle/) | Set a true cutting angle, with precise snapping. | `@brajesh31-dev/bias-bias-angle` |
+| [Grainline Compass](grainline-compass/) | Choose warp, weft or bias orientation for a pattern. | `@brajesh31-dev/bias-grainline-compass` |
+| [Button Spacing](button-spacing/) | Calculate and lay out equal button intervals from count and span. | `@brajesh31-dev/bias-button-spacing` |
+| [Pattern Mirror](pattern-mirror/) | Mirror a cut pattern with a reversible handedness preference. | `@brajesh31-dev/bias-pattern-mirror` |
+| [Pocket Placement](pocket-placement/) | Drag a pocket to exact constrained two-axis coordinates. | `@brajesh31-dev/bias-pocket-placement` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
