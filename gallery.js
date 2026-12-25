@@ -1,3 +1,8 @@
+import './pattern-decision/pattern-decision.js?v=43';
+import './look-composition/look-composition.js?v=43';
+import './fitting-calendar/fitting-calendar.js?v=43';
+import './fitting-checklist/fitting-checklist.js?v=43';
+import './tailor-measurement-import/tailor-measurement-import.js?v=43';
 import './motif-repeat/motif-repeat.js?v=38';
 import './fabric-direction/fabric-direction.js?v=38';
 import './swatch-compare/swatch-compare.js?v=38';
