@@ -27,9 +27,19 @@
     "./pattern-scale": "./pattern-scale/pattern-scale.js",
     "./thread-contrast": "./thread-contrast/thread-contrast.js",
     "./bobbin-winder": "./bobbin-winder/bobbin-winder.js",
-    "./pleat-planner": "./pleat-planner/pleat-planner.js"
+    "./pleat-planner": "./pleat-planner/pleat-planner.js",
+    "./seam-finish": "./seam-finish/seam-finish.js",
+    "./layer-stack": "./layer-stack/layer-stack.js",
+    "./pin-cushion": "./pin-cushion/pin-cushion.js",
+    "./fabric-yardage": "./fabric-yardage/fabric-yardage.js",
+    "./trim-allocation": "./trim-allocation/trim-allocation.js"
   },
   "files": [
+    "trim-allocation",
+    "fabric-yardage",
+    "pin-cushion",
+    "layer-stack",
+    "seam-finish",
     "pleat-planner",
     "bobbin-winder",
     "thread-contrast",
