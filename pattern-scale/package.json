@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pattern-scale",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Scale original length and width from a single uniform percentage.",
+  "main": "pattern-scale.js",
+  "exports": {
+    ".": "./pattern-scale.js",
+    "./style.css": "./pattern-scale.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pattern-scale.js",
+    "pattern-scale.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pattern-scale"
+  }
+}
