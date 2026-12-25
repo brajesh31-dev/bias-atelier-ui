@@ -37,9 +37,19 @@
     "./stitch-pitch": "./stitch-pitch/stitch-pitch.js",
     "./embroidery-palette": "./embroidery-palette/embroidery-palette.js",
     "./label-monogram": "./label-monogram/label-monogram.js",
-    "./applique-placement": "./applique-placement/applique-placement.js"
+    "./applique-placement": "./applique-placement/applique-placement.js",
+    "./motif-repeat": "./motif-repeat/motif-repeat.js",
+    "./fabric-direction": "./fabric-direction/fabric-direction.js",
+    "./swatch-compare": "./swatch-compare/swatch-compare.js",
+    "./weave-loupe": "./weave-loupe/weave-loupe.js",
+    "./textile-texture-notes": "./textile-texture-notes/textile-texture-notes.js"
   },
   "files": [
+    "textile-texture-notes",
+    "weave-loupe",
+    "swatch-compare",
+    "fabric-direction",
+    "motif-repeat",
     "applique-placement",
     "label-monogram",
     "embroidery-palette",
