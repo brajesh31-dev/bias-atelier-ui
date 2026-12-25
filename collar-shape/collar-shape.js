@@ -1,0 +1,10 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+const types=[['round','Round Peter Pan'],['pointed','Pointed shirt'],['stand','Mandarin stand']];
+export class BiasCollarShape extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./collar-shape.css',import.meta.url)}"><div class="display">${types.map(([id,name])=>`<img class="collar ${id}" src="${art(id)}" alt="${name} collar">`).join('')}</div><fieldset><legend>Collar construction</legend>${types.map(([id,name],i)=>`<label><input type="radio" name="collar" value="${id}" ${i?'':'checked'} aria-label="${name}"><img src="${art(id)}" alt=""><span>${name}</span></label>`).join('')}</fieldset><output aria-live="polite"></output>`;this.shadowRoot.addEventListener('change',()=>{this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))})}
+ connectedCallback(){this.#paint()}attributeChangedCallback(){this.#paint()}get value(){return this.shadowRoot.querySelector('input:checked')?.value||'round'}set value(v){if(!types.some(x=>x[0]===v))v='round';this.shadowRoot.querySelector('[value='+v+']').checked=true;this.#paint()}
+ formResetCallback(){this.value='round'}formDisabledCallback(){this.#paint()}formStateRestoreCallback(v){this.value=v}
+ #paint(){let s=this.shadowRoot,v=this.value,d=this.hasAttribute('disabled')||this.matches(':disabled');s.querySelectorAll('input').forEach(i=>{i.disabled=d;i.closest('label').classList.toggle('selected',i.checked)});s.querySelectorAll('.collar').forEach(i=>{let active=i.classList.contains(v);i.classList.toggle('active',active);i.setAttribute('aria-hidden',String(!active))});s.querySelector('output').textContent=types.find(x=>x[0]===v)[1]+' selected';this.#f.setFormValue(v)}
+}
+if(!customElements.get('bias-collar-shape'))customElements.define('bias-collar-shape',BiasCollarShape)
