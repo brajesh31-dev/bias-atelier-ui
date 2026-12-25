@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-seam-finish",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select three actual sewn seam constructions and show their practical descriptions.",
+  "main": "seam-finish.js",
+  "exports": {
+    ".": "./seam-finish.js",
+    "./style.css": "./seam-finish.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "seam-finish.js",
+    "seam-finish.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "seam-finish"
+  }
+}
