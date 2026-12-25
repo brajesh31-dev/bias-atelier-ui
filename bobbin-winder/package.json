@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-bobbin-winder",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate thread to a limited-capacity bobbin and undo winding steps.",
+  "main": "bobbin-winder.js",
+  "exports": {
+    ".": "./bobbin-winder.js",
+    "./style.css": "./bobbin-winder.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "bobbin-winder.js",
+    "bobbin-winder.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "bobbin-winder"
+  }
+}
