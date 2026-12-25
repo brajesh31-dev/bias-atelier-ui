@@ -1,0 +1,33 @@
+{
+  "name": "@brajesh31-dev/bias-atelier-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original couture inspired interactive web controls",
+  "exports": {
+    "./seam-allowance": "./seam-allowance/seam-allowance.js",
+    "./fabric-selector": "./fabric-selector/fabric-selector.js",
+    "./pattern-fold": "./pattern-fold/pattern-fold.js"
+  },
+  "files": [
+    "seam-allowance",
+    "fabric-selector",
+    "pattern-fold",
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "docs",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  },
+  "license": "MIT",
+  "author": "Brajesh Kumar"
+}
