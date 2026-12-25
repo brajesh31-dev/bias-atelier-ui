@@ -17,4 +17,4 @@ jobs:
       - run: npx playwright install --with-deps --only-shell chromium
       - run: npm test
       - run: |
-          for component in seam-allowance fabric-selector pattern-fold bias-angle grainline-compass button-spacing pattern-mirror pocket-placement notch-pair textile-patchwork fit-profile ease-calculator length-converter; do npm pack "./$component" --dry-run; done
+          node --input-type=module -e "import {readFileSync} from 'node:fs'; import {execFileSync} from 'node:child_process'; const p=JSON.parse(readFileSync('package.json','utf8')); for(const key of Object.keys(p.exports)){const dir=key.slice(2); if(!/^[a-z-]+$/.test(dir))throw Error('Invalid component path'); execFileSync('npm',['pack','./'+dir,'--dry-run'],{stdio:'inherit'});}"
