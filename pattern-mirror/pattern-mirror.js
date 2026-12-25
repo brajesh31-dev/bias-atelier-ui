@@ -1,0 +1,8 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export class BiasPatternMirror extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./pattern-mirror.css',import.meta.url)}"><div class="stage"><img class="pattern" src="${art('panel')}" alt="Asymmetrical paper pattern on cloth"><img class="rule" src="${art('rule')}" alt=""><img class="weight" src="${art('weight')}" alt=""></div><label><span>Left</span><input type="checkbox" role="switch" aria-label="Mirror pattern"><span>Right</span></label><output aria-live="polite"></output>`;this.shadowRoot.querySelector('input').addEventListener('change',()=>{this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))})}
+ connectedCallback(){this.#paint()}attributeChangedCallback(){this.#paint()}get value(){return this.shadowRoot.querySelector('input').checked?'right':'left'}set value(v){this.shadowRoot.querySelector('input').checked=v==='right';this.#paint()}formResetCallback(){this.value='left'}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot;s.querySelector('input').disabled=this.hasAttribute('disabled')||this.matches(':disabled');s.querySelector('.stage').classList.toggle('right',this.value==='right');s.querySelector('output').textContent=this.value==='right'?'Right-hand pattern':'Left-hand pattern';this.#f.setFormValue(this.value)}
+}
+if(!customElements.get('bias-pattern-mirror'))customElements.define('bias-pattern-mirror',BiasPatternMirror)
