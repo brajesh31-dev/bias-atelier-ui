@@ -7,9 +7,19 @@
   "exports": {
     "./seam-allowance": "./seam-allowance/seam-allowance.js",
     "./fabric-selector": "./fabric-selector/fabric-selector.js",
-    "./pattern-fold": "./pattern-fold/pattern-fold.js"
+    "./pattern-fold": "./pattern-fold/pattern-fold.js",
+    "./bias-angle": "./bias-angle/bias-angle.js",
+    "./grainline-compass": "./grainline-compass/grainline-compass.js",
+    "./button-spacing": "./button-spacing/button-spacing.js",
+    "./pattern-mirror": "./pattern-mirror/pattern-mirror.js",
+    "./pocket-placement": "./pocket-placement/pocket-placement.js"
   },
   "files": [
+    "pocket-placement",
+    "pattern-mirror",
+    "button-spacing",
+    "grainline-compass",
+    "bias-angle",
     "seam-allowance",
     "fabric-selector",
     "pattern-fold",
