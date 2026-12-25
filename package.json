@@ -17,9 +17,19 @@
     "./textile-patchwork": "./textile-patchwork/textile-patchwork.js",
     "./fit-profile": "./fit-profile/fit-profile.js",
     "./ease-calculator": "./ease-calculator/ease-calculator.js",
-    "./length-converter": "./length-converter/length-converter.js"
+    "./length-converter": "./length-converter/length-converter.js",
+    "./size-chart": "./size-chart/size-chart.js",
+    "./sleeve-length": "./sleeve-length/sleeve-length.js",
+    "./collar-shape": "./collar-shape/collar-shape.js",
+    "./hem-circumference": "./hem-circumference/hem-circumference.js",
+    "./waist-band": "./waist-band/waist-band.js"
   },
   "files": [
+    "waist-band",
+    "hem-circumference",
+    "collar-shape",
+    "sleeve-length",
+    "size-chart",
     "length-converter",
     "ease-calculator",
     "fit-profile",
