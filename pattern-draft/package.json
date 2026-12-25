@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pattern-draft",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Save and restore a local pattern draft without sending it anywhere.",
+  "main": "pattern-draft.js",
+  "exports": {
+    ".": "./pattern-draft.js",
+    "./style.css": "./pattern-draft.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pattern-draft.js",
+    "pattern-draft.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pattern-draft"
+  }
+}
