@@ -1,2 +1,4 @@
 # Choreography
 A paper measuring rail and actual native controls set the size and number. The needle and stitched line follow the current allowance. The fabric rack uses independent original swatches clipped to a rendered brass rail; selection lowers and settles the chosen cloth, returning the previous swatch by the same motion. The paper pattern folds using a separate flap plane around its edge; the weight travels with the actual fold setting. Supplemental stitch and grain overlays do not change the fold value. Reduced motion eliminates transitions without changing inputs.
+
+The cutting angle turns a separately rendered brass rule about its real pivot, grainline rotates the actual double-headed orientation arrow, button spacing positions individual mother-of-pearl buttons, mirror reverses the same asymmetrical piece, and pocket placement moves the same stitched asset within bounded fabric.
