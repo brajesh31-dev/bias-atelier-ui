@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-weave-loupe",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Inspect and magnify exact positions in a real textile photograph.",
+  "main": "weave-loupe.js",
+  "exports": {
+    ".": "./weave-loupe.js",
+    "./style.css": "./weave-loupe.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "weave-loupe.js",
+    "weave-loupe.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "weave-loupe"
+  }
+}
