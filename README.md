@@ -40,8 +40,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Embroidery Palette](embroidery-palette/) | Choose and reorder distinct thread colors with undo. | `@brajesh31-dev/bias-embroidery-palette` |
 | [Label Monogram](label-monogram/) | Enter a short monogram, choose a label and preview the exact initials. | `@brajesh31-dev/bias-label-monogram` |
 | [Applique Placement](applique-placement/) | Position an embroidered applique on a jacket, using pointer or keyboard. | `@brajesh31-dev/bias-applique-placement` |
+| [Motif Repeat](motif-repeat/) | Set repeat spacing and row offset for a fabric motif. | `@brajesh31-dev/bias-motif-repeat` |
+| [Fabric Direction](fabric-direction/) | Choose warp or weft orientation, and reverse the arrow independently. | `@brajesh31-dev/bias-fabric-direction` |
+| [Swatch Compare](swatch-compare/) | Reveal before and after cloth layers with an exact adjustable comparison. | `@brajesh31-dev/bias-swatch-compare` |
+| [Weave Loupe](weave-loupe/) | Inspect and magnify exact positions in a real textile photograph. | `@brajesh31-dev/bias-weave-loupe` |
+| [Textile Texture Notes](textile-texture-notes/) | Compare three actual swatch records and add local texture notes. | `@brajesh31-dev/bias-textile-texture-notes` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
