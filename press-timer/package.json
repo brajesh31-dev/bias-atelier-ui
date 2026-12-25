@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-press-timer",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Run, pause and reset a real monotonic local countdown.",
+  "main": "press-timer.js",
+  "exports": {
+    ".": "./press-timer.js",
+    "./style.css": "./press-timer.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "press-timer.js",
+    "press-timer.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "press-timer"
+  }
+}
