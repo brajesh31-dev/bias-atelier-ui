@@ -1,3 +1,8 @@
+import './size-chart/size-chart.js?v=18';
+import './sleeve-length/sleeve-length.js?v=18';
+import './collar-shape/collar-shape.js?v=18';
+import './hem-circumference/hem-circumference.js?v=18';
+import './waist-band/waist-band.js?v=18';
 import './notch-pair/notch-pair.js?v=13.1';
 import './textile-patchwork/textile-patchwork.js?v=13.1';
 import './fit-profile/fit-profile.js?v=13.1';
