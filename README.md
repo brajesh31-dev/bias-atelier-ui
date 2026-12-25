@@ -25,8 +25,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Collar Shape](collar-shape/) | Choose one of three real collar constructions. | `@brajesh31-dev/bias-collar-shape` |
 | [Hem Circumference](hem-circumference/) | Calculate the full hem circumference from the flat measured width. | `@brajesh31-dev/bias-hem-circumference` |
 | [Waist Band](waist-band/) | Adjust a real waistband overlap and fastening choice. | `@brajesh31-dev/bias-waist-band` |
+| [Shrinkage Estimate](shrinkage-estimate/) | Calculate pre-wash cut dimensions from measured shrinkage percentages. | `@brajesh31-dev/bias-shrinkage-estimate` |
+| [Pattern Scale](pattern-scale/) | Scale original length and width from a single uniform percentage. | `@brajesh31-dev/bias-pattern-scale` |
+| [Thread Contrast](thread-contrast/) | Evaluate the exact contrast of a foreground and background palette pair. | `@brajesh31-dev/bias-thread-contrast` |
+| [Bobbin Winder](bobbin-winder/) | Allocate thread to a limited-capacity bobbin and undo winding steps. | `@brajesh31-dev/bias-bobbin-winder` |
+| [Pleat Planner](pleat-planner/) | Calculate equal finished spacing and required extra fabric for knife pleats. | `@brajesh31-dev/bias-pleat-planner` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first eighteen. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first twenty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
