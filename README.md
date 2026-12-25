@@ -35,8 +35,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Pin Cushion](pin-cushion/) | Toggle nine individual marking pins in a velvet cushion. | `@brajesh31-dev/bias-pin-cushion` |
 | [Fabric Yardage](fabric-yardage/) | Estimate rows required from fabric width, piece dimensions and count. | `@brajesh31-dev/bias-fabric-yardage` |
 | [Trim Allocation](trim-allocation/) | Allocate a finite trim length between neckline, cuffs and hem. | `@brajesh31-dev/bias-trim-allocation` |
+| [Cut Pack](cut-pack/) | Place three sized rectangular pattern pieces into the cloth grid without overlap. | `@brajesh31-dev/bias-cut-pack` |
+| [Stitch Pitch](stitch-pitch/) | Choose the stitch length and calculate the number of intervals along a seam. | `@brajesh31-dev/bias-stitch-pitch` |
+| [Embroidery Palette](embroidery-palette/) | Choose and reorder distinct thread colors with undo. | `@brajesh31-dev/bias-embroidery-palette` |
+| [Label Monogram](label-monogram/) | Enter a short monogram, choose a label and preview the exact initials. | `@brajesh31-dev/bias-label-monogram` |
+| [Applique Placement](applique-placement/) | Position an embroidered applique on a jacket, using pointer or keyboard. | `@brajesh31-dev/bias-applique-placement` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first twenty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
