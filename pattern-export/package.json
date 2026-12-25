@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pattern-export",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preview and download exact measurement JSON or CSV bytes locally.",
+  "main": "pattern-export.js",
+  "exports": {
+    ".": "./pattern-export.js",
+    "./style.css": "./pattern-export.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pattern-export.js",
+    "pattern-export.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pattern-export"
+  }
+}
