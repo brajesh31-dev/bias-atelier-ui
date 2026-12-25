@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-swatch-archive",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Archive and restore independent swatch records with undo.",
+  "main": "swatch-archive.js",
+  "exports": {
+    ".": "./swatch-archive.js",
+    "./style.css": "./swatch-archive.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "swatch-archive.js",
+    "swatch-archive.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "swatch-archive"
+  }
+}
