@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-fit-profile",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record three independent fitting measurements.",
+  "main": "fit-profile.js",
+  "exports": {
+    ".": "./fit-profile.js",
+    "./style.css": "./fit-profile.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "fit-profile.js",
+    "fit-profile.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "fit-profile"
+  }
+}
