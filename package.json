@@ -32,9 +32,19 @@
     "./layer-stack": "./layer-stack/layer-stack.js",
     "./pin-cushion": "./pin-cushion/pin-cushion.js",
     "./fabric-yardage": "./fabric-yardage/fabric-yardage.js",
-    "./trim-allocation": "./trim-allocation/trim-allocation.js"
+    "./trim-allocation": "./trim-allocation/trim-allocation.js",
+    "./cut-pack": "./cut-pack/cut-pack.js",
+    "./stitch-pitch": "./stitch-pitch/stitch-pitch.js",
+    "./embroidery-palette": "./embroidery-palette/embroidery-palette.js",
+    "./label-monogram": "./label-monogram/label-monogram.js",
+    "./applique-placement": "./applique-placement/applique-placement.js"
   },
   "files": [
+    "applique-placement",
+    "label-monogram",
+    "embroidery-palette",
+    "stitch-pitch",
+    "cut-pack",
     "trim-allocation",
     "fabric-yardage",
     "pin-cushion",
