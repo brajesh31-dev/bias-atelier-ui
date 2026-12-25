@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-stitch-pitch",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose the stitch length and calculate the number of intervals along a seam.",
+  "main": "stitch-pitch.js",
+  "exports": {
+    ".": "./stitch-pitch.js",
+    "./style.css": "./stitch-pitch.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "stitch-pitch.js",
+    "stitch-pitch.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "stitch-pitch"
+  }
+}
