@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-final-outfit-board",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compose a constrained outfit, review and confirm the individual garment IDs.",
+  "main": "final-outfit-board.js",
+  "exports": {
+    ".": "./final-outfit-board.js",
+    "./style.css": "./final-outfit-board.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "final-outfit-board.js",
+    "final-outfit-board.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "final-outfit-board"
+  }
+}
