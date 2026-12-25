@@ -1,3 +1,8 @@
+import './shrinkage-estimate/shrinkage-estimate.js?v=23';
+import './pattern-scale/pattern-scale.js?v=23';
+import './thread-contrast/thread-contrast.js?v=23';
+import './bobbin-winder/bobbin-winder.js?v=23';
+import './pleat-planner/pleat-planner.js?v=23';
 import './size-chart/size-chart.js?v=18';
 import './sleeve-length/sleeve-length.js?v=18';
 import './collar-shape/collar-shape.js?v=18';
