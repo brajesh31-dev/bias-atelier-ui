@@ -1,3 +1,6 @@
+import './pattern-export/pattern-export.js?v=56';
+import './studio-order-review/studio-order-review.js?v=56';
+import './final-outfit-board/final-outfit-board.js?v=56';
 import './pattern-draft/pattern-draft.js?v=53';
 import './swatch-archive/swatch-archive.js?v=53';
 import './fit-review/fit-review.js?v=53';
