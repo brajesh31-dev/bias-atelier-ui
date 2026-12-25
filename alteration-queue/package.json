@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-alteration-queue",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Change and filter three local alteration jobs by status.",
+  "main": "alteration-queue.js",
+  "exports": {
+    ".": "./alteration-queue.js",
+    "./style.css": "./alteration-queue.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "alteration-queue.js",
+    "alteration-queue.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "alteration-queue"
+  }
+}
