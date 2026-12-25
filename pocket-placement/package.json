@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pocket-placement",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Drag a pocket to exact constrained two-axis coordinates.",
+  "main": "pocket-placement.js",
+  "exports": {
+    ".": "./pocket-placement.js",
+    "./style.css": "./pocket-placement.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pocket-placement.js",
+    "pocket-placement.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pocket-placement"
+  }
+}
