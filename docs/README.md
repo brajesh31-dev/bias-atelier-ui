@@ -1,0 +1,2 @@
+# Bias Atelier documentation
+The cutting-table trilogy is the quality anchor for this original 56-component collection. Every control is designed as an actual reusable interaction; the textile language informs each individual mechanism. Seam Allowance returns JSON with size and centimetres. Fabric Selector returns a stable material ID. Pattern Fold returns three independent booleans: folded, stitch and grain. All three use native form-associated custom elements, keyboard operations, programmatic setters and reset.
