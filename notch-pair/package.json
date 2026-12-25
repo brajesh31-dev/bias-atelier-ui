@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-notch-pair",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pair corresponding pattern notches; undo each seam link.",
+  "main": "notch-pair.js",
+  "exports": {
+    ".": "./notch-pair.js",
+    "./style.css": "./notch-pair.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "notch-pair.js",
+    "notch-pair.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "notch-pair"
+  }
+}
