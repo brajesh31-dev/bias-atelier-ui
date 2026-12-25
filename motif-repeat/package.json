@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-motif-repeat",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set repeat spacing and row offset for a fabric motif.",
+  "main": "motif-repeat.js",
+  "exports": {
+    ".": "./motif-repeat.js",
+    "./style.css": "./motif-repeat.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "motif-repeat.js",
+    "motif-repeat.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "motif-repeat"
+  }
+}
