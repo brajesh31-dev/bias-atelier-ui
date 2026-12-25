@@ -1,3 +1,8 @@
+import './seam-finish/seam-finish.js?v=28';
+import './layer-stack/layer-stack.js?v=28';
+import './pin-cushion/pin-cushion.js?v=28';
+import './fabric-yardage/fabric-yardage.js?v=28';
+import './trim-allocation/trim-allocation.js?v=28';
 import './shrinkage-estimate/shrinkage-estimate.js?v=23';
 import './pattern-scale/pattern-scale.js?v=23';
 import './thread-contrast/thread-contrast.js?v=23';
