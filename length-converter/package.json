@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-length-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert centimeters and inches, retaining the entered source value.",
+  "main": "length-converter.js",
+  "exports": {
+    ".": "./length-converter.js",
+    "./style.css": "./length-converter.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "length-converter.js",
+    "length-converter.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "length-converter"
+  }
+}
