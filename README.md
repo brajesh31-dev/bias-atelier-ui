@@ -20,8 +20,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Fit Profile](fit-profile/) | Record three independent fitting measurements. | `@brajesh31-dev/bias-fit-profile` |
 | [Ease Calculator](ease-calculator/) | Compare body and garment circumference to find signed ease. | `@brajesh31-dev/bias-ease-calculator` |
 | [Length Converter](length-converter/) | Convert centimeters and inches, retaining the entered source value. | `@brajesh31-dev/bias-length-converter` |
+| [Size Chart](size-chart/) | Compare sample garment sizes using bust, waist and hip measurements. | `@brajesh31-dev/bias-size-chart` |
+| [Sleeve Length](sleeve-length/) | Adjust the precise sleeve length with a reversible cuff. | `@brajesh31-dev/bias-sleeve-length` |
+| [Collar Shape](collar-shape/) | Choose one of three real collar constructions. | `@brajesh31-dev/bias-collar-shape` |
+| [Hem Circumference](hem-circumference/) | Calculate the full hem circumference from the flat measured width. | `@brajesh31-dev/bias-hem-circumference` |
+| [Waist Band](waist-band/) | Adjust a real waistband overlap and fastening choice. | `@brajesh31-dev/bias-waist-band` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirteen. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first eighteen. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
