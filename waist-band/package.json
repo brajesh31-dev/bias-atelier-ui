@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-waist-band",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a real waistband overlap and fastening choice.",
+  "main": "waist-band.js",
+  "exports": {
+    ".": "./waist-band.js",
+    "./style.css": "./waist-band.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "waist-band.js",
+    "waist-band.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "waist-band"
+  }
+}
