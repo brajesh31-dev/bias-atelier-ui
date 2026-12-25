@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-material-cost",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate exact line item prices and total for fabric, thread and buttons.",
+  "main": "material-cost.js",
+  "exports": {
+    ".": "./material-cost.js",
+    "./style.css": "./material-cost.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "material-cost.js",
+    "material-cost.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "material-cost"
+  }
+}
