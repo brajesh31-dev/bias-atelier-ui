@@ -15,8 +15,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Button Spacing](button-spacing/) | Calculate and lay out equal button intervals from count and span. | `@brajesh31-dev/bias-button-spacing` |
 | [Pattern Mirror](pattern-mirror/) | Mirror a cut pattern with a reversible handedness preference. | `@brajesh31-dev/bias-pattern-mirror` |
 | [Pocket Placement](pocket-placement/) | Drag a pocket to exact constrained two-axis coordinates. | `@brajesh31-dev/bias-pocket-placement` |
+| [Notch Pair](notch-pair/) | Pair corresponding pattern notches; undo each seam link. | `@brajesh31-dev/bias-notch-pair` |
+| [Textile Patchwork](textile-patchwork/) | Lay individual textile patches in a reversible sixteen-cell grid. | `@brajesh31-dev/bias-textile-patchwork` |
+| [Fit Profile](fit-profile/) | Record three independent fitting measurements. | `@brajesh31-dev/bias-fit-profile` |
+| [Ease Calculator](ease-calculator/) | Compare body and garment circumference to find signed ease. | `@brajesh31-dev/bias-ease-calculator` |
+| [Length Converter](length-converter/) | Convert centimeters and inches, retaining the entered source value. | `@brajesh31-dev/bias-length-converter` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirteen. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
