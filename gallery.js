@@ -1,3 +1,8 @@
+import './cut-pack/cut-pack.js?v=33';
+import './stitch-pitch/stitch-pitch.js?v=33';
+import './embroidery-palette/embroidery-palette.js?v=33';
+import './label-monogram/label-monogram.js?v=33';
+import './applique-placement/applique-placement.js?v=33';
 import './seam-finish/seam-finish.js?v=28';
 import './layer-stack/layer-stack.js?v=28';
 import './pin-cushion/pin-cushion.js?v=28';
