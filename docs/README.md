@@ -1,2 +1,4 @@
 # Bias Atelier documentation
 The cutting-table trilogy is the quality anchor for this original 56-component collection. Every control is designed as an actual reusable interaction; the textile language informs each individual mechanism. Seam Allowance returns JSON with size and centimetres. Fabric Selector returns a stable material ID. Pattern Fold returns three independent booleans: folded, stitch and grain. All three use native form-associated custom elements, keyboard operations, programmatic setters and reset.
+
+Bias Angle: a draggable brass arm maps to 0–90° with three snap positions; Grainline Compass: three native choices set warp/weft/bias; Button Spacing: computes interval and positions from count and span; Pattern Mirror: true handedness; Pocket Placement: two bounded coordinates with drag and native keyboard range paths.
