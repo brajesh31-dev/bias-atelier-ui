@@ -42,9 +42,19 @@
     "./fabric-direction": "./fabric-direction/fabric-direction.js",
     "./swatch-compare": "./swatch-compare/swatch-compare.js",
     "./weave-loupe": "./weave-loupe/weave-loupe.js",
-    "./textile-texture-notes": "./textile-texture-notes/textile-texture-notes.js"
+    "./textile-texture-notes": "./textile-texture-notes/textile-texture-notes.js",
+    "./pattern-decision": "./pattern-decision/pattern-decision.js",
+    "./look-composition": "./look-composition/look-composition.js",
+    "./fitting-calendar": "./fitting-calendar/fitting-calendar.js",
+    "./fitting-checklist": "./fitting-checklist/fitting-checklist.js",
+    "./tailor-measurement-import": "./tailor-measurement-import/tailor-measurement-import.js"
   },
   "files": [
+    "tailor-measurement-import",
+    "fitting-checklist",
+    "fitting-calendar",
+    "look-composition",
+    "pattern-decision",
     "textile-texture-notes",
     "weave-loupe",
     "swatch-compare",
