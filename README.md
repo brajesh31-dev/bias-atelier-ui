@@ -45,8 +45,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Swatch Compare](swatch-compare/) | Reveal before and after cloth layers with an exact adjustable comparison. | `@brajesh31-dev/bias-swatch-compare` |
 | [Weave Loupe](weave-loupe/) | Inspect and magnify exact positions in a real textile photograph. | `@brajesh31-dev/bias-weave-loupe` |
 | [Textile Texture Notes](textile-texture-notes/) | Compare three actual swatch records and add local texture notes. | `@brajesh31-dev/bias-textile-texture-notes` |
+| [Pattern Decision](pattern-decision/) | Select independent sewing pattern alternatives and review the exact chosen set. | `@brajesh31-dev/bias-pattern-decision` |
+| [Look Composition](look-composition/) | Combine a garment top, bottom and optional jacket with actual independent selections. | `@brajesh31-dev/bias-look-composition` |
+| [Fitting Calendar](fitting-calendar/) | Choose an exact valid appointment date and navigate calendar months. | `@brajesh31-dev/bias-fitting-calendar` |
+| [Fitting Checklist](fitting-checklist/) | Track individual fitting tasks and completion counts with undo. | `@brajesh31-dev/bias-fitting-checklist` |
+| [Tailor Measurement Import](tailor-measurement-import/) | Validate a local CSV of measurement rows before applying an exact snapshot. | `@brajesh31-dev/bias-tailor-measurement-import` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first thirty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first forty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
