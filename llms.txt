@@ -1,2 +1,14 @@
 # Bias Atelier UI
-Original couture component collection. Native form semantics, original WebP layers, CSS and ES modules. See docs/README.md, docs/ROADMAP.md and docs/CHOREOGRAPHY.md.
+
+An original couture-themed 56-component web library by Brajesh Kumar. Native form-associated web components, locally bundled original WebP artwork, independent HTML/CSS/ES modules, meaningful state and reversible interactions. No runtime external dependencies.
+
+- [Live collection](https://brajesh31-dev.github.io/bias-atelier-ui/)
+- [Component catalogue](docs/CATALOG.md)
+- [Install](docs/INSTALL.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Choreography](docs/CHOREOGRAPHY.md)
+- [Release and testing](docs/RELEASE.md)
+- [Security](SECURITY.md)
+
+Every component's folder contains its independent import, assets, example and README.
