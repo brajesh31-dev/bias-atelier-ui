@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-layer-stack",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Order the shell, lining and interfacing layers, with undo.",
+  "main": "layer-stack.js",
+  "exports": {
+    ".": "./layer-stack.js",
+    "./style.css": "./layer-stack.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "layer-stack.js",
+    "layer-stack.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "layer-stack"
+  }
+}
