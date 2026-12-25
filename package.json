@@ -22,9 +22,19 @@
     "./sleeve-length": "./sleeve-length/sleeve-length.js",
     "./collar-shape": "./collar-shape/collar-shape.js",
     "./hem-circumference": "./hem-circumference/hem-circumference.js",
-    "./waist-band": "./waist-band/waist-band.js"
+    "./waist-band": "./waist-band/waist-band.js",
+    "./shrinkage-estimate": "./shrinkage-estimate/shrinkage-estimate.js",
+    "./pattern-scale": "./pattern-scale/pattern-scale.js",
+    "./thread-contrast": "./thread-contrast/thread-contrast.js",
+    "./bobbin-winder": "./bobbin-winder/bobbin-winder.js",
+    "./pleat-planner": "./pleat-planner/pleat-planner.js"
   },
   "files": [
+    "pleat-planner",
+    "bobbin-winder",
+    "thread-contrast",
+    "pattern-scale",
+    "shrinkage-estimate",
     "waist-band",
     "hem-circumference",
     "collar-shape",
