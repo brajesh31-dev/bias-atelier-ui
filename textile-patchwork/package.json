@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-textile-patchwork",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Lay individual textile patches in a reversible sixteen-cell grid.",
+  "main": "textile-patchwork.js",
+  "exports": {
+    ".": "./textile-patchwork.js",
+    "./style.css": "./textile-patchwork.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "textile-patchwork.js",
+    "textile-patchwork.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "textile-patchwork"
+  }
+}
