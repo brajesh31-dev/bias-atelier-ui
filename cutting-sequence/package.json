@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-cutting-sequence",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Complete prerequisite-gated cutting tasks in order, with undo.",
+  "main": "cutting-sequence.js",
+  "exports": {
+    ".": "./cutting-sequence.js",
+    "./style.css": "./cutting-sequence.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "cutting-sequence.js",
+    "cutting-sequence.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "cutting-sequence"
+  }
+}
