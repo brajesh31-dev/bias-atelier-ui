@@ -1,3 +1,8 @@
+import './cutting-sequence/cutting-sequence.js?v=48';
+import './fitting-changes/fitting-changes.js?v=48';
+import './press-timer/press-timer.js?v=48';
+import './quality-inspection/quality-inspection.js?v=48';
+import './alteration-queue/alteration-queue.js?v=48';
 import './pattern-decision/pattern-decision.js?v=43';
 import './look-composition/look-composition.js?v=43';
 import './fitting-calendar/fitting-calendar.js?v=43';
