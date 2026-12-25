@@ -1,0 +1,6 @@
+import './seam-allowance/seam-allowance.js';
+import './fabric-selector/fabric-selector.js';
+import './pattern-fold/pattern-fold.js';
+const input=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#count'),entries=[...document.querySelectorAll('.entry')];
+function filter(){let text=input.value.toLowerCase().trim(),n=0;for(const e of entries){e.hidden=!(e.textContent.toLowerCase().includes(text)&&(!category.value||e.dataset.category===category.value));if(!e.hidden)n++}count.textContent=n+' of '+entries.length+' components'}
+input.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset').addEventListener('click',()=>{input.value='';category.value='';filter();input.focus()});filter()
