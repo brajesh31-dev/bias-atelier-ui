@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-thread-contrast",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Evaluate the exact contrast of a foreground and background palette pair.",
+  "main": "thread-contrast.js",
+  "exports": {
+    ".": "./thread-contrast.js",
+    "./style.css": "./thread-contrast.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "thread-contrast.js",
+    "thread-contrast.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "thread-contrast"
+  }
+}
