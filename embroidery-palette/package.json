@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-embroidery-palette",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose and reorder distinct thread colors with undo.",
+  "main": "embroidery-palette.js",
+  "exports": {
+    ".": "./embroidery-palette.js",
+    "./style.css": "./embroidery-palette.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "embroidery-palette.js",
+    "embroidery-palette.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "embroidery-palette"
+  }
+}
