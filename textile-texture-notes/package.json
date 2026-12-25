@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-textile-texture-notes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare three actual swatch records and add local texture notes.",
+  "main": "textile-texture-notes.js",
+  "exports": {
+    ".": "./textile-texture-notes.js",
+    "./style.css": "./textile-texture-notes.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "textile-texture-notes.js",
+    "textile-texture-notes.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "textile-texture-notes"
+  }
+}
