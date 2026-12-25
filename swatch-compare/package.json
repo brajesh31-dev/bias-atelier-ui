@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-swatch-compare",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reveal before and after cloth layers with an exact adjustable comparison.",
+  "main": "swatch-compare.js",
+  "exports": {
+    ".": "./swatch-compare.js",
+    "./style.css": "./swatch-compare.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "swatch-compare.js",
+    "swatch-compare.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "swatch-compare"
+  }
+}
