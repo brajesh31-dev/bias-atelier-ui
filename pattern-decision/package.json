@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-pattern-decision",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select independent sewing pattern alternatives and review the exact chosen set.",
+  "main": "pattern-decision.js",
+  "exports": {
+    ".": "./pattern-decision.js",
+    "./style.css": "./pattern-decision.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "pattern-decision.js",
+    "pattern-decision.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "pattern-decision"
+  }
+}
