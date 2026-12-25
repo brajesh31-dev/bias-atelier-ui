@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-cut-pack",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Place three sized rectangular pattern pieces into the cloth grid without overlap.",
+  "main": "cut-pack.js",
+  "exports": {
+    ".": "./cut-pack.js",
+    "./style.css": "./cut-pack.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "cut-pack.js",
+    "cut-pack.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "cut-pack"
+  }
+}
