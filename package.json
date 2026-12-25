@@ -12,9 +12,19 @@
     "./grainline-compass": "./grainline-compass/grainline-compass.js",
     "./button-spacing": "./button-spacing/button-spacing.js",
     "./pattern-mirror": "./pattern-mirror/pattern-mirror.js",
-    "./pocket-placement": "./pocket-placement/pocket-placement.js"
+    "./pocket-placement": "./pocket-placement/pocket-placement.js",
+    "./notch-pair": "./notch-pair/notch-pair.js",
+    "./textile-patchwork": "./textile-patchwork/textile-patchwork.js",
+    "./fit-profile": "./fit-profile/fit-profile.js",
+    "./ease-calculator": "./ease-calculator/ease-calculator.js",
+    "./length-converter": "./length-converter/length-converter.js"
   },
   "files": [
+    "length-converter",
+    "ease-calculator",
+    "fit-profile",
+    "textile-patchwork",
+    "notch-pair",
     "pocket-placement",
     "pattern-mirror",
     "button-spacing",
