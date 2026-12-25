@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-ease-calculator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare body and garment circumference to find signed ease.",
+  "main": "ease-calculator.js",
+  "exports": {
+    ".": "./ease-calculator.js",
+    "./style.css": "./ease-calculator.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "ease-calculator.js",
+    "ease-calculator.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "ease-calculator"
+  }
+}
