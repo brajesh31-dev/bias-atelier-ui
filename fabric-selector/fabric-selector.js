@@ -1,0 +1,9 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href,choices=[['indigo','Indigo linen'],['rose','Rose silk'],['sage','Sage twill']];
+export class BiasFabricSelector extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['value','disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./fabric-selector.css',import.meta.url)}"><fieldset><legend>Choose a fabric swatch</legend><div class="display"><img class="rack" src="${art('rack')}" alt=""><div class="swatches">${choices.map(([v,n])=>`<label><input type="radio" name="fabric" value="${v}" aria-label="${n}"><img class="cloth" src="${art(v)}" alt=""><span>${n}</span></label>`).join('')}</div></div></fieldset><output aria-live="polite"></output>`;this.shadowRoot.addEventListener('change',e=>{if(e.target.matches('input')){this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}})}
+ connectedCallback(){this.value=this.getAttribute('value')||'rose'}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')||'rose';else this.#paint()}get value(){return this.shadowRoot.querySelector('input:checked')?.value||'rose'}set value(v){if(!choices.some(([x])=>x===v))v='rose';this.shadowRoot.querySelector('input[value="'+v+'"]').checked=true;this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')||'rose'}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot;s.querySelector('fieldset').disabled=this.hasAttribute('disabled')||this.matches(':disabled');s.querySelector('output').textContent=choices.find(([v])=>v===this.value)[1]+' selected';this.#f.setFormValue(this.value)}
+}
+if(!customElements.get('bias-fabric-selector'))customElements.define('bias-fabric-selector',BiasFabricSelector)
