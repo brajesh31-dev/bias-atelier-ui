@@ -1,3 +1,8 @@
+import './motif-repeat/motif-repeat.js?v=38';
+import './fabric-direction/fabric-direction.js?v=38';
+import './swatch-compare/swatch-compare.js?v=38';
+import './weave-loupe/weave-loupe.js?v=38';
+import './textile-texture-notes/textile-texture-notes.js?v=38';
 import './cut-pack/cut-pack.js?v=33';
 import './stitch-pitch/stitch-pitch.js?v=33';
 import './embroidery-palette/embroidery-palette.js?v=33';
