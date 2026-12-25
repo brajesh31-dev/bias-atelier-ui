@@ -24,7 +24,7 @@ jobs:
       - run: |
           mkdir -p _site
           cp index.html gallery.css gallery.js _site/
-          cp -R seam-allowance fabric-selector pattern-fold docs _site/
+          cp -R seam-allowance fabric-selector pattern-fold bias-angle grainline-compass button-spacing pattern-mirror pocket-placement docs _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
