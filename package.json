@@ -47,9 +47,19 @@
     "./look-composition": "./look-composition/look-composition.js",
     "./fitting-calendar": "./fitting-calendar/fitting-calendar.js",
     "./fitting-checklist": "./fitting-checklist/fitting-checklist.js",
-    "./tailor-measurement-import": "./tailor-measurement-import/tailor-measurement-import.js"
+    "./tailor-measurement-import": "./tailor-measurement-import/tailor-measurement-import.js",
+    "./cutting-sequence": "./cutting-sequence/cutting-sequence.js",
+    "./fitting-changes": "./fitting-changes/fitting-changes.js",
+    "./press-timer": "./press-timer/press-timer.js",
+    "./quality-inspection": "./quality-inspection/quality-inspection.js",
+    "./alteration-queue": "./alteration-queue/alteration-queue.js"
   },
   "files": [
+    "alteration-queue",
+    "quality-inspection",
+    "press-timer",
+    "fitting-changes",
+    "cutting-sequence",
     "tailor-measurement-import",
     "fitting-checklist",
     "fitting-calendar",
