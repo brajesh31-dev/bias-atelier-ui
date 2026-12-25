@@ -1,5 +1,5 @@
 {
-  "name": "@brajesh31-dev/bias-bias-angle",
+  "name": "@brajesh31-dev/bias-angle",
   "version": "0.1.0",
   "type": "module",
   "description": "Set a true cutting angle, with precise snapping.",
