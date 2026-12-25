@@ -30,8 +30,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Thread Contrast](thread-contrast/) | Evaluate the exact contrast of a foreground and background palette pair. | `@brajesh31-dev/bias-thread-contrast` |
 | [Bobbin Winder](bobbin-winder/) | Allocate thread to a limited-capacity bobbin and undo winding steps. | `@brajesh31-dev/bias-bobbin-winder` |
 | [Pleat Planner](pleat-planner/) | Calculate equal finished spacing and required extra fabric for knife pleats. | `@brajesh31-dev/bias-pleat-planner` |
+| [Seam Finish](seam-finish/) | Select three actual sewn seam constructions and show their practical descriptions. | `@brajesh31-dev/bias-seam-finish` |
+| [Layer Stack](layer-stack/) | Order the shell, lining and interfacing layers, with undo. | `@brajesh31-dev/bias-layer-stack` |
+| [Pin Cushion](pin-cushion/) | Toggle nine individual marking pins in a velvet cushion. | `@brajesh31-dev/bias-pin-cushion` |
+| [Fabric Yardage](fabric-yardage/) | Estimate rows required from fabric width, piece dimensions and count. | `@brajesh31-dev/bias-fabric-yardage` |
+| [Trim Allocation](trim-allocation/) | Allocate a finite trim length between neckline, cuffs and hem. | `@brajesh31-dev/bias-trim-allocation` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first twenty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first twenty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
