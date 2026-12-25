@@ -1,0 +1,2 @@
+# Bias Atelier UI
+Original couture component collection. Native form semantics, original WebP layers, CSS and ES modules. See docs/README.md, docs/ROADMAP.md and docs/CHOREOGRAPHY.md.
