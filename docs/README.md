@@ -1,6 +1,17 @@
-# Bias Atelier documentation
-The cutting-table trilogy is the quality anchor for this original 56-component collection. Every control is designed as an actual reusable interaction; the textile language informs each individual mechanism. Seam Allowance returns JSON with size and centimetres. Fabric Selector returns a stable material ID. Pattern Fold returns three independent booleans: folded, stitch and grain. All three use native form-associated custom elements, keyboard operations, programmatic setters and reset.
+# Bias Atelier UI documentation
 
-Bias Angle: a draggable brass arm maps to 0–90° with three snap positions; Grainline Compass: three native choices set warp/weft/bias; Button Spacing: computes interval and positions from count and span; Pattern Mirror: true handedness; Pocket Placement: two bounded coordinates with drag and native keyboard range paths.
+Bias Atelier is an original couture-inspired library of 56 useful native Web Components, authored as independent, locally installable controls. It is designed around physical fabric, paper, metal and thread reactions rather than decorative animation on an unrelated generic screen.
 
-Notch Pair records actual matches in order with undo; Textile Patchwork holds 16 individual fabric values; Fit Profile records body measurements with validation; Ease Calculator reports signed absolute and relative fit; Length Converter retains an exact centimeter basis when switching units. The collection is copied to GitHub Pages from package exports, including every current component.
+## Guide
+
+- [Full catalogue: 56 components](CATALOG.md)
+- [Installation and distribution](INSTALL.md)
+- [Architecture and state contract](ARCHITECTURE.md)
+- [Accessibility](ACCESSIBILITY.md)
+- [Choreography and interactions](CHOREOGRAPHY.md)
+- [Testing and release](RELEASE.md)
+- [Original roadmap](ROADMAP.md)
+
+Every component lives at the repository root with its own HTML full demo, JavaScript module, CSS, original local WebP artwork, README, package metadata, MIT licence and notice. Use the gallery for live interaction and choose a full demo link when testing a standalone form.
+
+The design includes precise cutting and fitting calculations, realistic texture comparisons, ordered finite allocations, undoable selections, locally validated drafts and measurement exports, and explicit local confirmation flows. Example costs, measurements and care wording are illustrative, not product prices, instructions for heating equipment, or professional fitting advice.
