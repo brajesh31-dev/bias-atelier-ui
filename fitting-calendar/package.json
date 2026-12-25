@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-fitting-calendar",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose an exact valid appointment date and navigate calendar months.",
+  "main": "fitting-calendar.js",
+  "exports": {
+    ".": "./fitting-calendar.js",
+    "./style.css": "./fitting-calendar.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "fitting-calendar.js",
+    "fitting-calendar.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "fitting-calendar"
+  }
+}
