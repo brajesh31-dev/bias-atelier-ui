@@ -1,3 +1,8 @@
+import './pattern-draft/pattern-draft.js?v=53';
+import './swatch-archive/swatch-archive.js?v=53';
+import './fit-review/fit-review.js?v=53';
+import './fabric-care-label/fabric-care-label.js?v=53';
+import './material-cost/material-cost.js?v=53';
 import './cutting-sequence/cutting-sequence.js?v=48';
 import './fitting-changes/fitting-changes.js?v=48';
 import './press-timer/press-timer.js?v=48';
