@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-quality-inspection",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record three independent inspection findings and require complete review.",
+  "main": "quality-inspection.js",
+  "exports": {
+    ".": "./quality-inspection.js",
+    "./style.css": "./quality-inspection.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "quality-inspection.js",
+    "quality-inspection.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "quality-inspection"
+  }
+}
