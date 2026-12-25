@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-grainline-compass",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose warp, weft or bias orientation for a pattern.",
+  "main": "grainline-compass.js",
+  "exports": {
+    ".": "./grainline-compass.js",
+    "./style.css": "./grainline-compass.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "grainline-compass.js",
+    "grainline-compass.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "grainline-compass"
+  }
+}
