@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-look-composition",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Combine a garment top, bottom and optional jacket with actual independent selections.",
+  "main": "look-composition.js",
+  "exports": {
+    ".": "./look-composition.js",
+    "./style.css": "./look-composition.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "look-composition.js",
+    "look-composition.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "look-composition"
+  }
+}
