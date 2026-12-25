@@ -55,8 +55,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Press Timer](press-timer/) | Run, pause and reset a real monotonic local countdown. | `@brajesh31-dev/bias-press-timer` |
 | [Quality Inspection](quality-inspection/) | Record three independent inspection findings and require complete review. | `@brajesh31-dev/bias-quality-inspection` |
 | [Alteration Queue](alteration-queue/) | Change and filter three local alteration jobs by status. | `@brajesh31-dev/bias-alteration-queue` |
+| [Pattern Draft](pattern-draft/) | Save and restore a local pattern draft without sending it anywhere. | `@brajesh31-dev/bias-pattern-draft` |
+| [Swatch Archive](swatch-archive/) | Archive and restore independent swatch records with undo. | `@brajesh31-dev/bias-swatch-archive` |
+| [Fit Review](fit-review/) | Validate measurements, review an immutable local snapshot and confirm it. | `@brajesh31-dev/bias-fit-review` |
+| [Fabric Care Label](fabric-care-label/) | Create a local washing, drying and ironing instruction label. | `@brajesh31-dev/bias-fabric-care-label` |
+| [Material Cost](material-cost/) | Calculate exact line item prices and total for fabric, thread and buttons. | `@brajesh31-dev/bias-material-cost` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first forty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first fifty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
