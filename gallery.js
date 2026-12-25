@@ -1,3 +1,8 @@
+import './bias-angle/bias-angle.js';
+import './grainline-compass/grainline-compass.js';
+import './button-spacing/button-spacing.js';
+import './pattern-mirror/pattern-mirror.js';
+import './pocket-placement/pocket-placement.js';
 import './seam-allowance/seam-allowance.js';
 import './fabric-selector/fabric-selector.js';
 import './pattern-fold/pattern-fold.js';
