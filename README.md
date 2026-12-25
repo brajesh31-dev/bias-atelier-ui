@@ -50,8 +50,13 @@ An original couture atelier component library with tactile textile artwork, real
 | [Fitting Calendar](fitting-calendar/) | Choose an exact valid appointment date and navigate calendar months. | `@brajesh31-dev/bias-fitting-calendar` |
 | [Fitting Checklist](fitting-checklist/) | Track individual fitting tasks and completion counts with undo. | `@brajesh31-dev/bias-fitting-checklist` |
 | [Tailor Measurement Import](tailor-measurement-import/) | Validate a local CSV of measurement rows before applying an exact snapshot. | `@brajesh31-dev/bias-tailor-measurement-import` |
+| [Cutting Sequence](cutting-sequence/) | Complete prerequisite-gated cutting tasks in order, with undo. | `@brajesh31-dev/bias-cutting-sequence` |
+| [Fitting Changes](fitting-changes/) | Compare original and revised measurements, with a reversible local snapshot. | `@brajesh31-dev/bias-fitting-changes` |
+| [Press Timer](press-timer/) | Run, pause and reset a real monotonic local countdown. | `@brajesh31-dev/bias-press-timer` |
+| [Quality Inspection](quality-inspection/) | Record three independent inspection findings and require complete review. | `@brajesh31-dev/bias-quality-inspection` |
+| [Alteration Queue](alteration-queue/) | Change and filter three local alteration jobs by status. | `@brajesh31-dev/bias-alteration-queue` |
 
-Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first forty-three. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
+Each control has independent HTML, CSS, ES module, WebP assets, documentation, package metadata and tests. This is a 56-component plan presently shipping its first forty-eight. Install source locally using `npm install ./seam-allowance`; package names are reserved for the final verified GitHub release, not public npmjs publication.
 
 ## Run and verify
 ```sh
