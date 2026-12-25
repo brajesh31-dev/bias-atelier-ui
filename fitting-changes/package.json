@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/bias-fitting-changes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare original and revised measurements, with a reversible local snapshot.",
+  "main": "fitting-changes.js",
+  "exports": {
+    ".": "./fitting-changes.js",
+    "./style.css": "./fitting-changes.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "fitting-changes.js",
+    "fitting-changes.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bias-atelier-ui.git",
+    "directory": "fitting-changes"
+  }
+}
